@@ -4002,6 +4002,23 @@
     "id": 253
   },
   {
+    "name": "Shechtman lab",
+    "description": "Yoav Shechtman. Nano-bio optics lab: 3D localization microscopy, deep-learning image reconstruction and 3D-printed diffractive optical elements. Technion – Israel Institute of Technology, Haifa, Israel.",
+    "links": [
+      {
+        "label": "Homepage",
+        "url": "https://www.clever-microscopy.com/"
+      },
+      {
+        "label": "Software",
+        "url": "https://www.clever-microscopy.com/software"
+      }
+    ],
+    "category": "Labs and people",
+    "categorySlug": "labs",
+    "id": 254
+  },
+  {
     "name": "Sieben lab",
     "description": "Christian Sieben. Helmholtz Centre for Infection Research, Braunschweig, Germany.",
     "links": [
@@ -4016,7 +4033,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 254
+    "id": 255
   },
   {
     "name": "Stringer & Pachitariu labs",
@@ -4033,7 +4050,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 255
+    "id": 256
   },
   {
     "name": "Testa lab",
@@ -4050,7 +4067,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 256
+    "id": 257
   },
   {
     "name": "Tutkus lab",
@@ -4067,7 +4084,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 257
+    "id": 258
   },
   {
     "name": "Vicidomini lab",
@@ -4084,7 +4101,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 258
+    "id": 259
   },
   {
     "name": "Wählby lab",
@@ -4101,7 +4118,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 259
+    "id": 260
   },
   {
     "name": "Waller lab",
@@ -4126,7 +4143,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 260
+    "id": 261
   },
   {
     "name": "Weigert lab",
@@ -4143,7 +4160,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 261
+    "id": 262
   },
   {
     "name": "Wenzel lab",
@@ -4160,7 +4177,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 262
+    "id": 263
   },
   {
     "name": "York lab",
@@ -4177,7 +4194,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 263
+    "id": 264
   },
   {
     "name": "Zhao lab",
@@ -4194,7 +4211,7 @@
     ],
     "category": "Labs and people",
     "categorySlug": "labs",
-    "id": 264
+    "id": 265
   },
   {
     "name": "Fusion360",
@@ -4211,7 +4228,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 265
+    "id": 266
   },
   {
     "name": "Autodesk Inventor",
@@ -4228,7 +4245,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 266
+    "id": 267
   },
   {
     "name": "AutoCAD",
@@ -4245,7 +4262,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 267
+    "id": 268
   },
   {
     "name": "Solidworks",
@@ -4262,7 +4279,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 268
+    "id": 269
   },
   {
     "name": "RhinoCAD",
@@ -4279,7 +4296,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 269
+    "id": 270
   },
   {
     "name": "OpenSCAD",
@@ -4296,7 +4313,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 270
+    "id": 271
   },
   {
     "name": "FreeCAD",
@@ -4313,7 +4330,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 271
+    "id": 272
   },
   {
     "name": "Blender",
@@ -4330,7 +4347,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 272
+    "id": 273
   },
   {
     "name": "Tinkercad",
@@ -4347,7 +4364,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 273
+    "id": 274
   },
   {
     "name": "OnShape",
@@ -4364,7 +4381,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 274
+    "id": 275
   },
   {
     "name": "SketchUp",
@@ -4381,7 +4398,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 275
+    "id": 276
   },
   {
     "name": "Zenodo",
@@ -4395,7 +4412,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 276
+    "id": 277
   },
   {
     "name": "Thingiverse",
@@ -4409,7 +4426,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 277
+    "id": 278
   },
   {
     "name": "Fusion360",
@@ -4423,7 +4440,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 278
+    "id": 279
   },
   {
     "name": "GrabCAD",
@@ -4437,7 +4454,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 279
+    "id": 280
   },
   {
     "name": "Yeggi",
@@ -4451,7 +4468,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 280
+    "id": 281
   },
   {
     "name": "GitLab",
@@ -4465,7 +4482,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 281
+    "id": 282
   },
   {
     "name": "GitHub",
@@ -4479,7 +4496,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 282
+    "id": 283
   },
   {
     "name": "NIH 3D printing database",
@@ -4493,7 +4510,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 283
+    "id": 284
   },
   {
     "name": "Printables",
@@ -4507,7 +4524,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 284
+    "id": 285
   },
   {
     "name": "Ondsel lens",
@@ -4521,7 +4538,7 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 285
+    "id": 286
   },
   {
     "name": "OnShape",
@@ -4535,6 +4552,6 @@
     },
     "category": "CAD tools",
     "categorySlug": "cad-tools",
-    "id": 286
+    "id": 287
   }
 ]
