@@ -1,6 +1,7 @@
 | <div style="width:150px">Project</div>  | <div style="width:400px">Description</div> | <div style="width:150px">Resources</div> |
 | :---| :--- | :---
 |**-** |Free and open-source automated 3-D microscope. Pearce lab.|[Wijnen2016](https://doi.org/10.1111/jmi.12433), [Wiki](https://www.appropedia.org/Free_and_open-source_automated_3-D_microscope)
+|**3D-printed DOEs** |Diffractive optical elements, including phase masks for 3D localization microscopy, fabricated by 3D printing with index matching (liquid immersion or near-index-matched solids). Shechtman lab. |[OrangeKedem2021](https://www.nature.com/articles/s41467-021-23279-6), [OrangeKedem2023](https://www.nature.com/articles/s41377-023-01277-1)
 |**3DSMLM** |Build and operation of a custom 3D, multicolor, single-molecule localization microscope. Ries lab.| [Power2024](https://doi.org/10.1038/s41596-024-00989-x), [GitHub.io](https://github.com/ries-lab/3DSMLM)
 |**AttoBright** |Single-molecule detection on a portable 3D-printed microscope. Gambin lab. |[Brown2019](https://doi.org/10.1038/s41467-019-13617-0), [GitHub](https://github.com/GambinSiereckiLab/AttoBright)
 |**Autocollimator** |Autocollimator to align 4f systems. Gareme Johnaston and Brian Patton. |[FocalPlane](https://focalplane.biologists.com/2022/06/29/using-an-autocollimator-to-align-4f-systems/)
