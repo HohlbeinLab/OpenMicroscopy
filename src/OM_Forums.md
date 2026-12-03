@@ -12,6 +12,7 @@
 | **Global BioImaging Training Resource** | A community-driven resource consisting of training and informative material collected and curated by members of the imaging community for the use by anyone interested in imaging and microscopy. | [Website](https://globalbioimaging.org/international-training-courses/repository)
 | **iBiology**  | Free online series covering the basics of optics, transmitted light microscopy, fluorescence imaging, hardware and image processing, and latest advances in light microscopy.| [Website](https://www.ibiology.org/online-biology-courses/microscopy-series)
 | **image.sc** | Forum dedicated to imaging in the broadest sense. | [Website](https://forum.image.sc/)
+| **LIBRE hub** | Latin American Hub for Bioimaging Through Open Hardware. Communication platform for open-source research technologies with a recorded seminar and tutorial series. | [Website](https://librehub.github.io/), [YouTube](https://www.youtube.com/channel/UCKaffupDA8KKrDE0rd668Xw)
 | **Marine Biological Laboratory (MBL)** | Advanced Research Training Courses. | [Website](https://www.mbl.edu/education/courses/)
 | **Microlist** | A searchable database of resources for light microscopists. | [Website](https://www.microlist.org/)
 | **MyScope training** | MyScope training by Microscopy Australia. | [Website](https://myscope.training/)
