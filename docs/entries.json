@@ -3726,16 +3726,16 @@
     "id": 237
   },
   {
-    "name": "Haselhoff lab",
-    "description": "Jim Haselhoff. Synthetic Biology for engineering plant growth. University of Cambridge, UK.",
+    "name": "Haseloff lab",
+    "description": "Jim Haseloff. Synthetic Biology for engineering plant growth. University of Cambridge, UK.",
     "links": [
       {
         "label": "Homepage",
-        "url": "https://haseloff.plantsci.cam.ac.uk"
+        "url": "https://www.haseloff-lab.info"
       },
       {
         "label": "Microscopy",
-        "url": "https://haseloff.plantsci.cam.ac.uk/imaging/index.html"
+        "url": "https://www.haseloff-lab.info/imaging/index.html"
       },
       {
         "label": "GitHub",
@@ -4198,7 +4198,7 @@
   },
   {
     "name": "Wenzel lab",
-    "description": "Tobias Wenzel. Method development team: microfluidics and bioimgaing with Open Hardware automation for cellular interactions resesarch. UC Chile, Chile.",
+    "description": "Tobias Wenzel. Method development team: microfluidics and bioimaging with Open Hardware automation for cellular interactions research. UC Chile, Chile.",
     "links": [
       {
         "label": "Homepage",
