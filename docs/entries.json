@@ -17,8 +17,8 @@
     "id": 0
   },
   {
-    "name": "AutoDS (Auto-DeepSTORM)",
-    "description": "One-click image reconstruction in single-molecule localization microscopy via deep learning: Deep-STORM-based 2D reconstruction with pre-trained models (AutoDS) and a GUI pipeline for 3D localization (AutoDS3D). Shechtman lab.",
+    "name": "AutoDS",
+    "description": "One-click reconstruction in single-molecule localization microscopy via experimental parameter-aware deep learning: automated parameter extraction and Deep-STORM-based 2D reconstruction with pre-trained models (AutoDS), and a one-click GUI built on DeepSTORM3D for 3D localization (AutoDS3D). Shechtman lab.",
     "links": [
       {
         "label": "Saguy2025",
@@ -563,7 +563,7 @@
   },
   {
     "name": "Labthings",
-    "description": "Internet-of-Things-based Hardware control (e.g. Microcontrolers)",
+    "description": "Internet-of-Things-based Hardware control (e.g. Microcontrollers)",
     "links": [
       {
         "label": "GitHub",
