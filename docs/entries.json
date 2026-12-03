@@ -2968,7 +2968,7 @@
   },
   {
     "name": "Broad Institute BioImage collection",
-    "description": "Annotated biologial images for testing and validation.",
+    "description": "Annotated biological images for testing and validation.",
     "links": [
       {
         "label": "Website",
@@ -3050,7 +3050,7 @@
   },
   {
     "name": "GBIF",
-    "description": "Recommed by PLOS, Springer Nature providing Free and open access to biodiversity data.",
+    "description": "Recommended by PLOS, Springer Nature providing Free and open access to biodiversity data.",
     "links": [
       {
         "label": "Website",
@@ -3141,7 +3141,7 @@
   },
   {
     "name": "Open Source Hardware Channel (PLoS One)",
-    "description": "Currated List for Open Hardware projects in science (Tom Baden et al.).",
+    "description": "Curated list for Open Hardware projects in science (Tom Baden et al.).",
     "links": [
       {
         "label": "PLoS One",
