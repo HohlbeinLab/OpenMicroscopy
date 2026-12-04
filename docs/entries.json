@@ -1920,6 +1920,19 @@
     "id": 119
   },
   {
+    "name": "LFSM",
+    "description": "Laser-free super-resolution microscopy (LFSM). High-density superresolution microscopy with an incoherent light source and a conventional epifluorescence microscope setup by Kirti Prakash.",
+    "links": [
+      {
+        "label": "Prakash2021",
+        "url": "https://doi.org/10.1098/rsta.2020.0144"
+      }
+    ],
+    "category": "Hardware",
+    "categorySlug": "hardware",
+    "id": 120
+  },
+  {
     "name": "LifeHack",
     "description": "An open-source, modular microscope for live & fixed cell single-molecule imaging. Holden lab.",
     "links": [
@@ -1930,7 +1943,7 @@
     ],
     "category": "Hardware",
     "categorySlug": "hardware",
-    "id": 120
+    "id": 121
   },
   {
     "name": "liteTIRF",
@@ -1947,7 +1960,7 @@
     ],
     "category": "Hardware",
     "categorySlug": "hardware",
-    "id": 121
+    "id": 122
   },
   {
     "name": "LITOS",
@@ -1960,19 +1973,6 @@
       {
         "label": "GitHub",
         "url": "https://github.com/pertzlab/LITOS"
-      }
-    ],
-    "category": "Hardware",
-    "categorySlug": "hardware",
-    "id": 122
-  },
-  {
-    "name": "LFSM",
-    "description": "Laser-free super-resolution microscopy (LFSM). High-density superresolution microscopy with an incoherent light source and a conventional epifluorescence microscope setup by Kirti Prakash.",
-    "links": [
-      {
-        "label": "Prakash2021",
-        "url": "https://doi.org/10.1098/rsta.2020.0144"
       }
     ],
     "category": "Hardware",
@@ -2059,6 +2059,10 @@
       {
         "label": "Voigt2019",
         "url": "https://doi.org/10.1038/s41592-019-0554-0"
+      },
+      {
+        "label": "Vladimirov2024",
+        "url": "https://doi.org/10.1038/s41467-024-46770-2"
       },
       {
         "label": "Website",
@@ -2180,6 +2184,10 @@
         "url": "https://doi.org/10.3389/fncel.2019.00141"
       },
       {
+        "label": "Guo2023",
+        "url": "https://doi.org/10.1126/sciadv.adg3918"
+      },
+      {
         "label": "GitHub",
         "url": "https://github.com/Aharoni-Lab/Miniscope-v4"
       },
@@ -2297,6 +2305,10 @@
       {
         "label": "Collins2020",
         "url": "https://doi.org/10.1364/BOE.385729"
+      },
+      {
+        "label": "Chisholm2026",
+        "url": "https://doi.org/10.1111/jmi.70192"
       },
       {
         "label": "Website",
@@ -2568,12 +2580,20 @@
     "description": "Sea and plankton imaging for citizen science. Prakash lab.",
     "links": [
       {
+        "label": "Pollina2022",
+        "url": "https://doi.org/10.3389/fmars.2022.949428"
+      },
+      {
         "label": "Pollina2020",
         "url": "https://www.biorxiv.org/content/10.1101/2020.04.23.056978v1"
       },
       {
         "label": "Website",
         "url": "https://www.planktoscope.org/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/PlanktoScope/PlanktoScope"
       }
     ],
     "category": "Hardware",
