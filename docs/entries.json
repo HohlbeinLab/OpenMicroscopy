@@ -1403,7 +1403,7 @@
   },
   {
     "name": "Autocollimator",
-    "description": "Autocollimator to align 4f systems. Gareme Johnaston and Brian Patton.",
+    "description": "Autocollimator to align 4f systems. Graeme Johnstone and Brian Patton.",
     "links": [
       {
         "label": "FocalPlane",
@@ -1598,8 +1598,8 @@
     "description": "The eduWOSM: an advanced optical microscope for education.",
     "links": [
       {
-        "label": "Carter2024",
-        "url": "https://doi.org/10.1101/2024.08.10.607181"
+        "label": "Carter2025",
+        "url": "https://elifesciences.org/reviewed-preprints/104046"
       },
       {
         "label": "Website",
@@ -1706,7 +1706,7 @@
   },
   {
     "name": "Filters for microscopy",
-    "description": "3D printed DIY filters for oblique ilumination and dark field microscopy.",
+    "description": "3D printed DIY filters for oblique illumination and dark field microscopy.",
     "links": [
       {
         "label": "Github-Contrast",
@@ -1864,8 +1864,8 @@
     "description": "Open-source simultaneous triple-color TIRF microscope for live-cell and single-molecule imaging. Ganzinger Lab.",
     "links": [
       {
-        "label": "Niederauer2022",
-        "url": "https://www.biorxiv.org/content/10.1101/2022.12.19.521031v2"
+        "label": "Niederauer2023",
+        "url": "https://doi.org/10.1016/j.ohx.2023.e00404"
       },
       {
         "label": "GitHub",
@@ -1967,7 +1967,7 @@
     "id": 122
   },
   {
-    "name": "LSFM",
+    "name": "LFSM",
     "description": "Laser-free super-resolution microscopy (LFSM). High-density superresolution microscopy with an incoherent light source and a conventional epifluorescence microscope setup by Kirti Prakash.",
     "links": [
       {
@@ -1994,7 +1994,7 @@
   },
   {
     "name": "MatchboxScope",
-    "description": "ESP32-based mini microscope for belo 10 Euros.",
+    "description": "ESP32-based mini microscope for below 10 Euros.",
     "links": [
       {
         "label": "GitHub",
@@ -2564,7 +2564,7 @@
     "id": 159
   },
   {
-    "name": "PlanktonScope",
+    "name": "PlanktoScope",
     "description": "Sea and plankton imaging for citizen science. Prakash lab.",
     "links": [
       {
@@ -2620,7 +2620,7 @@
     "links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/TadPath/PUMA/tree/v0.1"
+        "url": "https://github.com/TadPath/PUMA"
       },
       {
         "label": "Tadrous2021",
@@ -2808,7 +2808,7 @@
     "description": "Open-source two-photon microscopy. Gordon lab.",
     "links": [
       {
-        "label": "Rosenberger2014",
+        "label": "Rosenegger2014",
         "url": "https://doi.org/10.1371/journal.pone.0110475"
       }
     ],
