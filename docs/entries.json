@@ -1602,6 +1602,10 @@
         "url": "https://elifesciences.org/reviewed-preprints/104046"
       },
       {
+        "label": "Carter2024",
+        "url": "https://doi.org/10.1101/2024.08.10.607181"
+      },
+      {
         "label": "Website",
         "url": "https://wosmic.org/"
       }
@@ -1866,6 +1870,10 @@
       {
         "label": "Niederauer2023",
         "url": "https://doi.org/10.1016/j.ohx.2023.e00404"
+      },
+      {
+        "label": "Niederauer2022",
+        "url": "https://www.biorxiv.org/content/10.1101/2022.12.19.521031v2"
       },
       {
         "label": "GitHub",
@@ -2757,7 +2765,7 @@
   },
   {
     "name": "smfBox",
-    "description": "Microscpe for single-molecule FRET.",
+    "description": "Microscope for single-molecule FRET.",
     "links": [
       {
         "label": "Ambrose2020",
