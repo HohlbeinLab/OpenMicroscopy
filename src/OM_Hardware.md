@@ -16,7 +16,7 @@
 |**descSPIM** |Affordable and easy-to-build light-sheet microscope optimized for tissue clearing techniques. Susaki lab. |[Otomo2024](https://doi.org/10.1038/s41467-024-49131-1), [Github](https://github.com/dbsb-juntendo/descSPIM)
 |**DIY Camera Test Bench** |Low-cost, Do-It-Yourself (DIY), test bench setup that closely follows the currently recognized standard on camera performance evaluation (EMVA 1288). |[Website](https://www.thepulsar.be/article/diy-camera-test-bench-setup)
 |**DIY SDCM** |Versatile, do-it-yourself, low-cost spinning disk confocal microscope |[Halpern2021](https://doi.org/10.1101/2021.09.04.458950)
-|**eduWOSM** |The eduWOSM: an advanced optical microscope for education. | [Carter2025](https://elifesciences.org/reviewed-preprints/104046), [Website](https://wosmic.org/)
+|**eduWOSM** |The eduWOSM: an advanced optical microscope for education. | [Carter2025](https://elifesciences.org/reviewed-preprints/104046), [Carter2024](https://doi.org/10.1101/2024.08.10.607181), [Website](https://wosmic.org/)
 |**easySTORM** |easySTORM: a robust, lower-cost approach to localisation and TIRF microscopy. French lab. |[Kwakwa2015](https://doi.org/10.1002%2Fjbio.201500324)
 |**eduSPIM** |An educational light sheet microscope. Huisken lab. |[Jahr2016](https://doi.org/10.1371/journal.pone.0161402)
 |**EnderScope** |A low-cost 3D printer-based scanning microscope for microplastic detection. Pickering lab. |[Burke2024](https://doi.org/10.1098/rsta.2023.0214), [GitHub](https://github.com/Pickering-Lab/EnderScope)
@@ -34,7 +34,7 @@
 |**Incubot** |A 3D printer-based microscope for long-term live cell imaging within a tissue culture incubator. Pickering lab. |[Merces2021](https://doi.org/10.1016/j.ohx.2021.e00189)
 |**Incustream** |An Open-Hardware Live-Cell Imaging System Based on Inverted Bright-Field Microscopy and Automated Mechanical Scanning for Real-Time and Long-Term Imaging of Microplates in Incubator |[Gürkan2019](https://ieeexplore.ieee.org/document/8706880)
 |**Janelia Research Campus Tools and Innovations** | Collection of helpful tools, data and resources that can be created in the lab. | [Website](https://www.janelia.org/open-science/tools-and-innovations) |
-|**K2 TIRF** | Open-source simultaneous triple-color TIRF microscope for live-cell and single-molecule imaging. Ganzinger Lab. | [Niederauer2023](https://doi.org/10.1016/j.ohx.2023.e00404), [GitHub](https://ganzingerlab.github.io/K2TIRF/K2TIRF/component_table.html)
+|**K2 TIRF** | Open-source simultaneous triple-color TIRF microscope for live-cell and single-molecule imaging. Ganzinger Lab. | [Niederauer2023](https://doi.org/10.1016/j.ohx.2023.e00404), [Niederauer2022](https://www.biorxiv.org/content/10.1101/2022.12.19.521031v2), [GitHub](https://ganzingerlab.github.io/K2TIRF/K2TIRF/component_table.html)
 |**Laser Engine**  |Blueprints for a low-cost laser engine for wide-field and localization microscopy. Ries lab. |[Schröder2020](https://www.osapublishing.org/boe/fulltext.cfm?uri=boe-11-2-609&id=425622), [GitHub](https://github.com/ries-lab/LaserEngine)|
 |**LEGOLish** |LEGO(R)-based Light sheet microscopy.  | [Website (offline)](https://legolish.org/)  
 |**LEMOLish** |LEGO(R)-based Light sheet microscopy of cleared samples. |[Website](https://lemolish.mystrikingly.com/)
@@ -78,7 +78,7 @@
 |**pDPC** | Open-source implementation of polarisation-resolved single-shot differential phase contrast microscopy (pDPC) on a modular openFrame-based microscope. French lab. |[Liu2025](https://doi.org/10.1016/j.ohx.2024.e00622), [Zenodo](https://zenodo.org/records/14536403) |
 |**pgFocus** |pgFocus is an open source and open hardware, for noncommercial use, focus stabilization device developed by Karl Bellvé.  |[Bellve2014](https://doi.org/10.1016/j.bpj.2013.11.3354), [Wiki (offline)](http://big.umassmed.edu/wiki/index.php/PgFocus)
 |**Picroscope** | Development of a low-cost system for simultaneous longitudinal biological imaging. |[Victoria2021](https://doi.org/10.1038/s42003-021-02779-7), [Github](https://github.com/braingeneers/picroscope-supplement)
-|**PlanktoScope** | Sea and plankton imaging for citizen science. Prakash lab. |[Pollina2022](https://doi.org/10.3389/fmars.2022.949428),[Pollina2020](https://www.biorxiv.org/content/10.1101/2020.04.23.056978v1), [Website](https://www.planktoscope.org/), [GitHub](https://github.com/PlanktoScope/PlanktoScope) |
+|**PlanktoScope** | Sea and plankton imaging for citizen science. Prakash lab. |[Pollina2022](https://doi.org/10.3389/fmars.2022.949428), [Pollina2020](https://www.biorxiv.org/content/10.1101/2020.04.23.056978v1), [Website](https://www.planktoscope.org/), [GitHub](https://github.com/PlanktoScope/PlanktoScope) |
 |**Pi-based FPM** |Low-cost, sub-micron resolution, wide-field computational microscopy using opensource hardware. Waller lab and Konda lab. |[Aidukas2019](https://www.nature.com/articles/s41598-019-43845-9)|
 |**PiFocus** |Astigmatism-based active focus stabilisation with universal objective lens compatibility, extended operating range and nanometer precision. |[Rahmani2024](https://doi.org/10.1364/OE.520845), [GitHub](https://github.com/PonjavicLab/PiFocus), [Zenodo](https://zenodo.org/records/10726263) |
 |**PUMA** |Modular, option to add SLM, heads up display etc.  |[GitHub](https://github.com/TadPath/PUMA), [Tadrous2021](https://onlinelibrary.wiley.com/doi/10.1111/jmi.13043)
@@ -90,7 +90,7 @@
 |**Smartphone Fluorescence Spectroscopy** |A smartphone spectrophotometry for readout of fluorescence-based biological assays. |[Yu2014](https://doi.org/10.1021/ac502080t)
 |**STORM** |A blueprint for cost-efficient localization microscopy. Sauer lab. |[Holm2014](https://doi.org/10.1002%2Fcphc.201300739)
 |**Strobe microfluidics stage** |Workstation suitable for local digital fabrication for imaging fast processes, particularly for microfluidic droplet generation. Wenzel lab. |[GitHub](https://github.com/wenzel-lab/strobe-enhanced-microscopy-stage)
-|**smfBox** |Microscpe for single-molecule FRET. | [Ambrose2020](https://doi.org/10.1038/s41467-020-19468-4), [GitHub.io](https://craggslab.github.io/smfBox/)
+|**smfBox** |Microscope for single-molecule FRET. | [Ambrose2020](https://doi.org/10.1038/s41467-020-19468-4), [GitHub.io](https://craggslab.github.io/smfBox/)
 |**Squid**  |Squid: Simplifying quantitative imaging platform development and deployment. Prakash lab. |[Li2020](https://doi.org/10.1101/2020.12.28.424613), [Website](https://squid-imaging.org/)
 |**Syringe pumps**  |Ender3 3D printer kit transformed into open, programmable syringe pump set. Saggiomo lab. |[Baas2021](https://doi.org/10.1016/j.ohx.2021.e00219), [GitHub](https://github.com/Vsaggiomo/Ender3-syringe-pumps)
 |**TWINKLE** |An open-source two-photon microscope for teaching and research. Thiberge lab. |[Schottdorf2025](https://doi.org/10.1371/journal.pone.0318924), [GitHub](https://github.com/BrainCOGS/Microscope)
